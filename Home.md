@@ -1,1 +1,1 @@
-Welcome to the PyMOLPlus wiki!
+Welcome to the Gshare wiki!
